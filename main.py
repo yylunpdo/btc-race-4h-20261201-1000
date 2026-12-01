@@ -18,6 +18,8 @@ Design (from backtests on this kit's 1440-bar dev window, exact engine):
   else 6 bars later. Each RT is ~breakeven on price (random walk) and costs
   ~$0.16; total ~28 trades, ~$1.87 costs. Backtest: dev +$24.42, 28 trades,
   maxDD 3.32%; rolling 240-bar windows: 28 trades everywhere, maxDD <= 2.74%.
+  Verified by grade-local: net PnL +$24.421265, 28 trades, maxDD 0.033239,
+  fees $1.865377, 0 rejected, L1 regrade reproduced byte for byte.
 - Crash valve (tail hedge): if the 10-bar return is below -150 bps, sell
   everything; re-enter $250/bar once the 10-bar return is above +30 bps.
 
