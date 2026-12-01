@@ -43,6 +43,10 @@ Design:
   25 trades, maxDD 3.28%; rolling 240-bar mean -$0.01 (v3: $0.00),
   beat buy-and-hold in 8/21 coarse windows (v3: 7/21).
   Buy-and-hold on the same dev window: +$25.32, 1 trade.
+  Verified by grade-local (commit 5e97c96): net PnL +$25.897230,
+  25 trades, maxDD 0.032815, fees $1.626103, 0 rejected, L1 regrade
+  reproduced, action_log_sha256
+  a716df4bc55c168c7385e7d3d8c2545fad1059a811084ea454abdc55d4a30889.
 
 Deterministic: no network, no wall clock, no files outside the repo, no
 random. Python 3.13 stdlib only, via the vendored SDK shim.
