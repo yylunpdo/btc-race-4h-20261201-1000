@@ -33,6 +33,10 @@ Design (from backtests on this kit's 1440-bar dev window, exact engine):
   (61 windows, step 20: always exactly 23). Backtest: dev +$25.46,
   23 trades, maxDD 3.31%; rolling 240-bar maxDD <= 2.66%.
   Buy-and-hold on the same dev window: +$25.32, 1 trade.
+  Verified by grade-local (commit c57df97): net PnL +$25.460943,
+  23 trades, maxDD 0.033076, fees $1.544402, 0 rejected, L1 regrade
+  reproduced, action_log_sha256
+  c0f9359b75d6e10cced03beb5ef7d6301445ed41ef88f6ee9779fb3b3d827fc9.
 
 Deterministic: no network, no wall clock, no files outside the repo, no
 random. Python 3.13 stdlib only, via the vendored SDK shim.
